@@ -1,0 +1,27 @@
+# Core Application Framework
+streamlit==1.39.0
+
+# AI/ML Libraries
+openai==1.54.4
+
+# Database & Backend
+supabase==2.8.1
+postgrest==0.17.0
+
+# Data Processing & Analysis
+pandas==2.2.3
+numpy==1.26.4
+
+# Data Visualization
+plotly==5.24.1
+
+# Additional Streamlit Components
+streamlit-option-menu==0.4.0
+
+# Utility Libraries
+python-dotenv==1.0.1
+requests==2.32.3
+pydantic==2.9.2
+
+# Development & Production
+gunicorn==23.0.0
